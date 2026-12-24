@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ESP32: Upload + Monitor",
+      "type": "process",
+      "command": "/bin/zsh",
+      "args": ["${workspaceFolder}/.vscode/esp32.sh", "upload", "${file}"],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true, "focus": true },
+      "runOptions": { "instanceLimit": 1, "instancePolicy": "terminateOldest" },
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP32: Monitor only",
+      "type": "process",
+      "command": "/bin/zsh",
+      "args": ["${workspaceFolder}/.vscode/esp32.sh", "monitor"],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true, "focus": true },
+      "problemMatcher": []
+    }
+  ]
+}

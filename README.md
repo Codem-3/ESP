@@ -1,0 +1,13 @@
+# ESP32 learning projects
+
+Board: ESP32 DevKit (38 pins). Each project has its own folder.
+
+| Folder | What it does |
+| --- | --- |
+| `esp32_first_test` | Prints chip info, scans WiFi, blinks the on-board LED |
+| `phone_led` | Control the on-board LED from a phone over the board's own WiFi |
+
+## Upload
+
+Open a project's `.ino` file in VS Code and press `Cmd+Shift+B`.
+The task uses `arduino-cli` from Arduino IDE. The port is set in `.vscode/esp32.sh`.
