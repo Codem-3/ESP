@@ -7,6 +7,7 @@ Board: ESP32 DevKit (38 pins). Each project has its own folder.
 | `esp32_first_test` | Prints chip info, scans WiFi, blinks the on-board LED |
 | `phone_led` | Control the on-board LED from a phone over the board's own WiFi |
 | `touch_lamp` | Touch pin 4 to switch the on-board LED on and off |
+| `reaction_game` | Touch as fast as you can when the LED lights up |
 
 ## Upload
 
