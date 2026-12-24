@@ -12,7 +12,7 @@ WebServer server(80);                  // 80 is the normal port for web pages
 
 int brightness = 0;                    // 0 = off, 255 = full
 bool blinking = false;
-int blinkSpeed = 10000;                  // Milliseconds. Smaller = faster
+int blinkSpeed = 50;                  // Milliseconds. Smaller = faster
 
 // The page your phone shows
 const char PAGE[] = R"HTML(

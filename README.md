@@ -8,6 +8,10 @@ Board: ESP32 DevKit (38 pins). Each project has its own folder.
 | `phone_led` | Control the on-board LED from a phone over the board's own WiFi |
 | `touch_lamp` | Touch pin 4 to switch the on-board LED on and off |
 | `reaction_game` | Touch as fast as you can when the LED lights up |
+| `parking_sensor` | LED blinks faster as something gets closer to the ultrasonic sensor |
+| `parking_web` | Parking sensor with a web page that changes color and beeps |
+| `air_piano` | Play notes by moving your hand in front of the sensor |
+| `hand_plane` | Fly a plane with your hand and dodge rocks |
 
 ## Upload
 
