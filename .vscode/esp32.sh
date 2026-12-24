@@ -2,9 +2,11 @@
 # Usage: esp32.sh upload <file.ino>  |  esp32.sh monitor
 CLI="/Applications/Arduino IDE.app/Contents/Resources/app/lib/backend/resources/arduino-cli"
 BOARD="esp32:esp32:esp32:UploadSpeed=115200"
-PORT="${ESP_PORT:-/dev/cu.usbserial-0001}"
+# Use the first USB board found (the port name differs between boards).
+ports=(/dev/cu.(usbserial|wchusbserial|SLAB_USBtoUART|usbmodem)*(N))
+PORT="${ESP_PORT:-$ports[1]}"
 
-[[ -e "$PORT" ]] || { echo "Board not found on $PORT. Check the USB cable."; exit 1; }
+[[ -e "$PORT" ]] || { echo "Board not found. Check the USB cable."; exit 1; }
 
 if [[ "$1" == upload ]]; then
   [[ "$2" == *.ino ]] || { echo "Open your .ino file first, then press Cmd+Shift+B again."; exit 1; }

@@ -12,6 +12,8 @@ Board: ESP32 DevKit (38 pins). Each project has its own folder.
 | `parking_web` | Parking sensor with a web page that changes color and beeps |
 | `air_piano` | Play notes by moving your hand in front of the sensor |
 | `hand_plane` | Fly a plane with your hand and dodge rocks |
+| `morse` | Tap Morse code on pin 4 and read the letters on a web page |
+| `radar` | Sensor on a servo draws what is around it |
 
 ## Upload
 
