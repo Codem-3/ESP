@@ -21,3 +21,6 @@ Board: ESP32 DevKit (38 pins). Each project has its own folder.
 
 Open a project's `.ino` file in VS Code and press `Cmd+Shift+B`.
 The task uses `arduino-cli` from Arduino IDE. The port is set in `.vscode/esp32.sh`.
+
+
+<img width="1120" height="538" alt="esp32_pinmap" src="https://github.com/user-attachments/assets/3893d737-71be-4599-8d32-0f3504f2762a" />
