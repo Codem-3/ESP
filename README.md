@@ -14,6 +14,8 @@ Board: ESP32 DevKit (38 pins). Each project has its own folder.
 | `hand_plane` | Fly a plane with your hand and dodge rocks |
 | `morse` | Tap Morse code on pin 4 and read the letters on a web page |
 | `radar` | Sensor on a servo draws what is around it, with alarm LEDs, buzzer and IR remote (needs the IRremote library) |
+| `car` | Drive the robot car from a phone, computer or IR remote (needs IRremote) |
+| `car_plus` | Car that dances, roams, guards, has moods and shows a radar (needs IRremote) |
 
 ## Upload
 
