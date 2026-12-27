@@ -16,6 +16,8 @@ Board: ESP32 DevKit (38 pins). Each project has its own folder.
 | `radar` | Sensor on a servo draws what is around it, with alarm LEDs, buzzer and IR remote (needs the IRremote library) |
 | `car` | Drive the robot car from a phone, computer or IR remote (needs IRremote) |
 | `car_plus` | Car that dances, roams, guards, has moods and shows a radar (needs IRremote) |
+| `arm_servo_90` | ACEBOTT QD007 arm: holds all five servos at 90 degrees for assembly |
+| `arm_car` | Car with the ACEBOTT QD007 arm: drive, move the arm, grab, stack blocks, follow a line or a person, record poses |
 
 ## Upload
 
